@@ -1,0 +1,22 @@
+ACTIVIDADES DE APRENDIZAJE
+ACTIVIDAD: SISTEMA DE CONTROL DE VERSIONES
+
+Versión 1
+
+El control de versiones permite registrar los cambios realizados
+en los archivos de un proyecto de software.
+
+Equipo:
+3IRI2V
+
+Integrantes:
+Carlos Daniel Guillen Rios
+Carlos Uribe Herbia
+Diego Gael Guzman Flores
+Jesus Emilio Villarreal Aleman
+
+
+Versión 2
+
+Git permite conservar un historial de cambios y recuperar
+versiones anteriores de los archivos.
