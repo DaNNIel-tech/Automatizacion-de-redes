@@ -30,15 +30,15 @@ IP de administración.
 
 ### Evidencias
 
-![Repositorio](evidencias/01-repositorio.png)
 
-![Topología](evidencias/02-topologia.png)
 
-![Router R1](evidencias/03-informacion-router.png)
+![Topología](evidencias/01-topologia.png)
 
-![PC1](evidencias/04-informacion-PC1.png)
+![Router R1](evidencias/02-informacion-router.png)
 
-![PC2](evidencias/05-informacion-PC2.png)
+![PC1](evidencias/03-informacion-PC1.png)
+
+![PC2](evidencias/04-informacion-PC2.png)
 
 ### Organización de datos
 
@@ -46,9 +46,8 @@ La información de los cinco dispositivos se almacenó
 en el archivo data/dispositivos.json mediante un arreglo
 de objetos con identificadores únicos.
 
-![Archivo JSON](evidencias/08-archivo-json.png)
+![Archivo JSON](evidencias/05-archivo-json.png)
 
-![Validación JSON](evidencias/09-validacion-json.png)
 
 ## 3. Formatos de datos
 
@@ -75,11 +74,11 @@ intercambiar información mediante una API REST.
 
 ### Evidencias
 
-![Formato JSON](evidencias/16-formato-json.png)
+![Formato JSON](evidencias/15-formato-json.png)
 
-![Formato YAML](evidencias/17-formato-yaml.png)
+![Formato YAML](evidencias/16-formato-xml.png)
 
-![Formato XML](evidencias/18-formato-xml.png)
+![Formato XML](evidencias/17-formato-yaml.png)
 
 ## 4. Funciones desarrolladas
 
@@ -98,7 +97,7 @@ estén vacíos.
 
 ### Evidencias
 
-![Funciones Python](evidencias/10-gestion-datos.png)
+![Funciones Python](evidencias/06-gestion-datos.png)
 
 ![Consulta de dispositivos](evidencias/11-consulta-dispositivos.png)
 
@@ -126,9 +125,9 @@ lectura de JSON sin modificar los datos originales.
 
 ### Evidencias
 
-![Pruebas unitarias](evidencias/12-pruebas-unitarias.png)
+![Pruebas unitarias](evidencias/11-pruebas-unitarias-3.png)
 
-![Pruebas adicionales](evidencias/14-pruebas-adicionales.png)
+![Pruebas adicionales](evidencias/13-pruebas-adicionales.png)
 
 ## 6. Comandos utilizados
 
@@ -160,9 +159,9 @@ validación de información en los casos evaluados.
 
 ### Evidencias
 
-![Ejecución inicial](evidencias/13-ejecucion-pruebas.png)
+![Ejecución inicial](evidencias/12-ejecucion-cinco-pruebas.png)
 
-![Resultados finales](evidencias/15-resultados-ocho-pruebas.png)
+![Resultados finales](evidencias/14-ejecucion-ocho-pruebas.png)
 
 ## 8. Fundamentos de API REST
 
