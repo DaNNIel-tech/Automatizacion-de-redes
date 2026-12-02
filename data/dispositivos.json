@@ -1,0 +1,44 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "R1",
+        "tipo": "Router",
+        "ip": "192.168.20.1",
+        "ip_secundaria": "192.168.30.1",
+        "estado": "Activo",
+        "funcion": "Enrutamiento entre redes"
+    },
+    {
+        "id": 2,
+        "nombre": "Switch1",
+        "tipo": "Switch",
+        "ip": "No aplica",
+        "estado": "Activo",
+        "funcion": "Conmutacion"
+    },
+    {
+        "id": 3,
+        "nombre": "Switch2",
+        "tipo": "Switch",
+        "ip": "No aplica",
+        "estado": "Activo",
+        "funcion": "Conmutacion"
+    },
+    {
+        "id": 4,
+        "nombre": "PC1",
+        "tipo": "VPCS",
+        "ip": "192.168.20.2",
+        "estado": "Activo",
+        "funcion": "Equipo terminal"
+    },
+    {
+        "id": 5,
+        "nombre": "PC2",
+        "tipo": "VPCS",
+        "ip": "192.168.30.2",
+        "estado": "Activo",
+        "funcion": "Equipo terminal"
+    }
+]

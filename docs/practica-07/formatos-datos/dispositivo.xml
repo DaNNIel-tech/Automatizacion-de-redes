@@ -1,0 +1,12 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<dispositivo>
+    <id>1</id>
+    <nombre>R1</nombre>
+    <tipo>Router</tipo>
+    <ip>192.168.20.1</ip>
+    <ip_secundaria>192.168.30.1</ip_secundaria>
+    <estado>Activo</estado>
+    <funcion>Enrutamiento entre redes</funcion>
+</dispositivo>
