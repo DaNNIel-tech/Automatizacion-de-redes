@@ -83,59 +83,95 @@ También revisamos que la documentación y las evidencias estuvieran en el repos
 El proyecto quedó organizado de esta manera:
 
 ```text
+
 automatizacion-redes/
 │
-├── README.md
-├── requirements.txt
+├── .vscode/
+│   └── settings.json
+│
+├── actividad-control-versiones/
+│   └── registro.txt
+├── data/
+│   ├── .gitkeep
+│   └── dispositivos.json
+│
+├── docs/
+│   ├── practica-01/
+│   │   ├── evidencias/
+│   │   ├── instalacion.md
+│   │   ├── configuracion.md
+│   │   └── verificacion.md
+│   │
+│   ├── practica-02/
+│   │   ├── README.md
+│   │   ├── topologia-01/
+│   │   │   ├── topologia.png
+│   │   │   ├── configuracion.md
+│   │   │   └── evidencias/
+│   │   └── topologia-02/
+│   │       ├── topologia.png
+│   │       ├── configuracion.md
+│   │       └── evidencias/
+│   │
+│   ├── practica-03/
+│   │   ├── README.md
+│   │   └── evidencias/
+│   │
+│   ├── practica-04/
+│   │   ├── README.md
+│   │   ├── recursos-python.md
+│   │   ├── recursos-redes.md
+│   │   ├── comunidades-colaboracion.md
+│   │   └── evidencias/
+│   │
+│   ├── practica-05/
+│   │   ├── README.md
+│   │   └── evidencias/
+│   │
+│   ├── practica-06/
+│   │   ├── README.md
+│   │   └── evidencias/
+│   │       ├── topologia_1/
+│   │       ├── topologia_2/
+│   │       └── topologia_3/
+│   │
+│   ├── practica-07/
+│   │   ├── README.md
+│   │   ├── formatos-datos/
+│   │   ├──  evidencias/
+│   │   └── requirements.txt
+│   │
+│   ├── practica-08/
+│   │   ├── README.md
+│   │   └── evidencias/
+│   │
+│   └── practica-09/
+│       ├── README.md
+│       ├── requirements.txt
+│       └── evidencias/
 │
 ├── src/
 │   ├── hola_mundo.py
-│   └── dispositivos.py
+│   ├── dispositivos.py
+│   ├── automatizacion_telnet.py
+│   │
+│   ├── practica_06/
+│   │   ├── topologia_1_routers.py
+│   │   ├── topologia_2_lan.py
+│   │   └── topologia_3_dos_redes.py
+│   │
+│   ├── gestion_datos.py
+│   │
+│   └── api/
+│       └── app.py
 │
 ├── tests/
-├── data/
+│   └── test_gestion_datos.py
 │
-└── docs/
-    │
-    ├── practica-01/
-    │   ├── evidencias/
-    │   │   ├── 01-python.png
-    │   │   ├── 02-vscode.png
-    │   │   ├── 03-python-vscode.png
-    │   │   ├── 04-entorno-virtual.png
-    │   │   ├── 05-hola-mundo.png
-    │   │   ├── 06-git.png
-    │   │   ├── 07-git-identidad.png
-    │   │   ├── 08-github.png
-    │   │   ├── 09-postman.png
-    │   │   ├── 10-openconnect.png
-    │   │   ├── 11-docker.png
-    │   │   ├── 12-gns3.png
-    │   │   ├── 13-gns3-vm.png
-    │   │   ├── 14-vmware.png
-    │   │   ├── 15-importacion-gns3-vm.png
-    │   │   └── 16-integracion-gns3.png
-    │   │
-    │   ├── instalacion.md
-    │   ├── configuracion.md
-    │   └── verificacion.md
-    │
-    ├── practica-02/
-    │   ├── README.md
-    │   │
-    │   ├── topologia-01/
-    │   │   ├── topologia.png
-    │   │   ├── configuracion.md
-    │   │   └── evidencias/
-    │   │
-    │   └── topologia-02/
-    │       ├── topologia.png
-    │       ├── configuracion.md
-    │       └── evidencias/
-    │
-    └── practica-03/
-        ├── README.md
-        └── evidencias/
+├── .gitignore
+├── README.md
+└── requirements.txt
+
 ```
 "README.md" tiene la información de la práctica.
 
