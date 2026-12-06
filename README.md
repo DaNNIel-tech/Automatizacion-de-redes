@@ -335,3 +335,122 @@ Los conocimientos adquiridos permiten establecer una base para desarrollar herra
 - [Documentación de la Práctica 05](docs/practica-05/README.md)
 - [Script de automatización Telnet](src/automatizacion_telnet.py)
 - [Evidencias de la práctica](docs/practica-05/evidencias/)
+
+
+## Práctica 06: Automatización de dispositivos de red mediante Python y Telnet
+
+### Descripción
+
+En esta práctica se desarrollaron tres topologías de red en GNS3, utilizando scripts de Python para automatizar tareas de configuración y consulta de dispositivos mediante Telnet.
+
+### Actividades realizadas
+
+- Construcción de una topología con dos routers.
+- Implementación de una red LAN.
+- Interconexión de dos segmentos de red.
+- Desarrollo de un script para cada topología.
+- Automatización de configuraciones y consultas.
+- Verificación de los resultados obtenidos.
+
+### Relación con el proyecto integrador
+
+Esta práctica permitió ampliar el uso de Python para automatizar diferentes escenarios de red, reduciendo la necesidad de realizar configuraciones manuales.
+
+### Archivos de la práctica
+
+- [Documentación de la Práctica 06](docs/practica-06/README.md)
+- [Evidencias de la práctica](docs/practica-06/evidencias/)
+
+
+## Práctica 07: Organización de datos y API REST
+
+### Descripción
+
+En esta práctica se organizó la información de los dispositivos de red mediante formatos de datos estructurados y se desarrollaron funciones en Python para consultar y validar dicha información.
+
+También se estudiaron los fundamentos de las API REST y se diseñaron los endpoints necesarios para administrar los dispositivos.
+
+### Actividades realizadas
+
+- Organización de los dispositivos en un archivo JSON.
+- Comparación de los formatos JSON, YAML y XML.
+- Desarrollo de funciones de lectura, búsqueda y validación.
+- Desarrollo de ocho pruebas unitarias mediante unittest.
+- Investigación de métodos y códigos de estado HTTP.
+- Diseño de los endpoints de la API REST.
+
+### Relación con el proyecto integrador
+
+Esta práctica estableció las bases para administrar la información de los dispositivos de red y preparar su integración con una API REST.
+
+### Archivos de la práctica
+
+- [Documentación de la Práctica 07](docs/practica-07/Readme.md)
+- [Gestión de datos](src/gestion_datos.py)
+- [Pruebas unitarias](tests/test_gestion_datos.py)
+- [Datos de los dispositivos](data/dispositivos.json)
+- [Evidencias de la práctica](docs/practica-07/evidencias/)
+
+
+## Práctica 08: Desarrollo de una API REST con Flask
+
+### Descripción
+
+En esta práctica se desarrolló una API REST utilizando Python y Flask para administrar la información de los dispositivos de red mediante operaciones CRUD y solicitudes HTTP.
+
+Se utilizó un archivo JSON para almacenar la información y conservar los cambios realizados.
+
+### Actividades realizadas
+
+- Instalación y configuración de Flask.
+- Desarrollo de funciones de lectura y escritura de datos.
+- Implementación de los métodos GET, POST, PUT y DELETE.
+- Validación de los datos recibidos.
+- Manejo de errores en las solicitudes HTTP.
+- Pruebas de funcionamiento mediante PowerShell.
+- Ejecución de las pruebas unitarias.
+
+### Relación con el proyecto integrador
+
+Esta práctica permitió integrar los datos de los dispositivos con una API REST, facilitando su administración sin necesidad de modificar manualmente el archivo JSON.
+
+### Archivos de la práctica
+
+- [Documentación de la Práctica 08](docs/practica-08/readme.md)
+- [Código fuente de la API](src/api/app.py)
+- [Datos de los dispositivos](data/dispositivos.json)
+- [Dependencias del proyecto](requirements.txt)
+- [Evidencias de la práctica](docs/practica-08/evidencias/)
+
+
+## Práctica 09: Pruebas, validación y presentación del sistema de automatización
+
+### Descripción
+
+En esta práctica se integraron los elementos desarrollados durante las actividades anteriores y se realizaron pruebas mediante Postman para comprobar el funcionamiento de la API REST.
+
+Se verificaron las operaciones CRUD, el almacenamiento de la información y las respuestas de la API ante solicitudes incorrectas.
+
+### Actividades realizadas
+
+- Verificación de la estructura del proyecto.
+- Validación del archivo JSON.
+- Ejecución de la API REST con Flask.
+- Creación de una colección de solicitudes en Postman.
+- Pruebas funcionales de las operaciones CRUD.
+- Pruebas de manejo de errores.
+- Verificación de los códigos HTTP 200, 201, 400, 404 y 405.
+- Integración de la infraestructura simulada, los scripts de Python, los datos y la API.
+- Documentación de los resultados obtenidos.
+
+### Relación con el proyecto integrador
+
+Esta práctica permitió comprobar el funcionamiento de los principales componentes del sistema desarrollado durante la asignatura, desde la simulación de redes hasta la administración de dispositivos mediante una API REST.
+
+### Archivos de la práctica
+
+- [Documentación de la Práctica 09](docs/practica-09/README.md)
+- [Código fuente de la API](src/api/app.py)
+- [Datos de los dispositivos](data/dispositivos.json)
+- [Evidencias de la práctica](docs/practica-09/evidencias/)
+
